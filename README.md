@@ -41,6 +41,7 @@
 - **Language:** HTML, CSS, JavaScript
 - **Math Rendering:** MathJax
 - **Visualization:** Plotly.js
+- **CI/CD:** GitHub Actions
 - **Hosting:** GitHub Pages
 
 ---
