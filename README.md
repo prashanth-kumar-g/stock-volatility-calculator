@@ -48,6 +48,9 @@
 
 ## ✨ Features
 
+- 🎛️ **Customizable Analysis Inputs**
+Enter the names of two companies, select a Daily, Weekly, or Monthly timeframe, and specify the number of periods to set up a personalized volatility comparison.
+
 - 🗂 **Dynamic Input Tables**
 Generate tables for entering historical stock prices of two companies.
 
