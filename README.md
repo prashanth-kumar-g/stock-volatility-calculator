@@ -142,7 +142,7 @@ Thank you for supporting this project!
 ## 📜 License
 
 This project is licensed under the [CC BY-NC 4.0 License](LICENSE).  
-You may use and modify this code for personal or educational purposes—see `LICENSE` for full details.
+You may use and modify this code for personal or educational purposes. See `LICENSE` for full details.
 
 ---
 
