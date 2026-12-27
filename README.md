@@ -52,13 +52,13 @@
 Enter the names of two companies, select a Daily, Weekly, or Monthly timeframe, and specify the number of periods to set up a personalized volatility comparison.
 
 - 🗂 **Dynamic Input Tables**
-Generate tables for entering historical stock prices of two companies.
+Generate tables with company-wise columns and period-wise rows for entering the historical stock prices of both companies.
 
 - 🧮 **Statistical Analysis**
 Compute and display prices, deviations, and squared deviations tables; render Mean, Standard Deviation (SD), and Coefficient of Variation (CV) with MathJax.
 
 - 📈 **Interactive Charts**
-Visualize price trends with Plotly.js—mean lines, deviation markers, and toolbar options for zooming, autoscaling, and downloading.
+Visualize stock prices trends with Plotly.js — mean lines, deviation markers, and toolbar options for zooming, autoscaling, and downloading.
 
 - 📋 **Comparative Report**
 View side‑by‑side summaries of statistical results, volatility, risk level, return potential, and tailored investment recommendations.
